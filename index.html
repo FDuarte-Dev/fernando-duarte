@@ -1,1 +1,53 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/fernando-duarte/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><link rel="apple-touch-icon" href="/fernando-duarte/logo192.png"/><link rel="manifest" href="/fernando-duarte/manifest.json"/><title>Fernando Duarte</title><script defer="defer" src="/fernando-duarte/static/js/main.ccdc9832.js"></script><link href="/fernando-duarte/static/css/main.37d2dae5.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fernando Duarte · Senior Software Engineer</title>
+    <meta
+      name="description"
+      content="Senior Software Engineer specializing in backend development, system modernization and cloud-native solutions (.NET, Java, PHP, AWS, Azure)."
+    />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#0c1220" />
+
+    <link rel="icon" href="/fernando-duarte/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/fernando-duarte/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/fernando-duarte/apple-touch-icon.png" />
+    <link rel="manifest" href="/fernando-duarte/manifest.webmanifest" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Fernando Duarte · Senior Software Engineer" />
+    <meta
+      property="og:description"
+      content="Backend development, system modernization and cloud-native solutions."
+    />
+    <meta property="og:url" content="https://fduarte-dev.github.io/fernando-duarte/" />
+    <meta property="og:image" content="https://fduarte-dev.github.io/fernando-duarte/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Apply the saved (or system) theme before first paint to avoid a flash. -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var theme =
+            saved === 'light' || saved === 'dark'
+              ? saved
+              : window.matchMedia('(prefers-color-scheme: light)').matches
+                ? 'light'
+                : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'light' ? '#f4f6fb' : '#0c1220');
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/fernando-duarte/assets/index-DiqH6JVn.js"></script>
+    <link rel="stylesheet" crossorigin href="/fernando-duarte/assets/index-IP0aMlSZ.css">
+  </head>
+  <body>
+    <noscript>This site needs JavaScript to run.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

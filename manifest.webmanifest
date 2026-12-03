@@ -1,0 +1,13 @@
+{
+  "name": "Fernando Duarte",
+  "short_name": "Fernando Duarte",
+  "description": "Senior Software Engineer specializing in backend development, system modernization and cloud-native solutions.",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0c1220",
+  "background_color": "#0c1220"
+}
