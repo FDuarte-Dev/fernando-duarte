@@ -1,0 +1,63 @@
+.panel {
+  position: relative;
+  display: grid;
+  gap: 1.5rem;
+  overflow: hidden;
+  container-type: inline-size;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(60% 90% at 100% 0%, var(--accent-soft), transparent 70%),
+    var(--bg-raised);
+  box-shadow: var(--shadow);
+}
+
+.email {
+  width: fit-content;
+  max-width: 100%;
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 5.4cqi, 2.1rem);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.3em;
+  transition:
+    color 0.2s,
+    text-decoration-color 0.2s;
+}
+
+.email:hover {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.links {
+  display: grid;
+  gap: 0.6rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.links a:hover {
+  color: var(--accent);
+}

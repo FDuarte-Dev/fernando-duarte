@@ -1,0 +1,107 @@
+.degree {
+  display: grid;
+  justify-items: start;
+  gap: 0.35rem;
+}
+
+.degreeTitle {
+  font-size: clamp(1.4rem, 1.1rem + 1vw, 1.85rem);
+}
+
+.institution {
+  margin-top: 0.4rem;
+  font-weight: 500;
+}
+
+.degreeMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1.25rem;
+  margin-bottom: 1.25rem;
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+}
+
+.flipped {
+  transform: rotate(180deg);
+}
+
+.curriculum {
+  width: 100%;
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.curriculum[hidden] {
+  display: none;
+}
+
+.course {
+  border-bottom: 1px solid var(--line);
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.summary:hover .courseName {
+  color: var(--accent);
+}
+
+.courseName {
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.ects {
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.chevron {
+  color: var(--text-faint);
+  transition: transform 0.2s;
+}
+
+.course[open] .chevron {
+  transform: rotate(180deg);
+}
+
+.courseBody {
+  display: grid;
+  gap: 1rem;
+  max-width: 68ch;
+  padding: 0 0 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.98rem;
+}
+
+.courseProjects {
+  display: grid;
+  gap: 0.4rem;
+  padding-left: 1rem;
+  border-left: 1px solid var(--line-strong);
+}
+
+.courseProjects dt {
+  color: var(--text-faint);
+  font-size: 0.8125rem;
+}
+
+.courseProjects strong {
+  display: block;
+  color: var(--text);
+  font-weight: 500;
+}

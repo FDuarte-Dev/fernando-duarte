@@ -1,0 +1,47 @@
+.list {
+  border-bottom: 1px solid var(--line);
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  padding-block: 1.4rem;
+  border-top: 1px solid var(--line);
+}
+
+.icon {
+  width: 4rem;
+  height: 4rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.name {
+  font-size: 1.25rem;
+}
+
+.description {
+  margin-top: 0.2rem;
+  color: var(--text-muted);
+  font-size: 0.98rem;
+}
+
+.status {
+  grid-column: 2;
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+@media (min-width: 40rem) {
+  .item {
+    grid-template-columns: 4rem 1fr auto;
+  }
+
+  .status {
+    grid-column: auto;
+  }
+}

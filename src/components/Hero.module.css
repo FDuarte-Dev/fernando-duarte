@@ -1,0 +1,120 @@
+.hero {
+  position: relative;
+  overflow: clip;
+  padding-block: clamp(3rem, 8vw, 7rem) clamp(4rem, 8vw, 6.5rem);
+}
+
+.grid {
+  display: grid;
+  gap: 3rem;
+  align-items: center;
+}
+
+.name {
+  font-size: clamp(2.9rem, 1.4rem + 6.4vw, 5.6rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+}
+
+.lede {
+  max-width: 36ch;
+  margin-top: 1.5rem;
+  font-size: clamp(1.25rem, 1rem + 1vw, 1.65rem);
+  line-height: 1.4;
+}
+
+.bio {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 56ch;
+  margin-top: 1.25rem;
+  color: var(--text-muted);
+}
+
+.stack {
+  margin-top: 1.75rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+/* The glow sits behind the portrait and is the page's one decorative flourish. */
+.portraitWrap {
+  position: relative;
+  isolation: isolate;
+  justify-self: start;
+  width: min(100%, 20rem);
+}
+
+.portraitWrap::before {
+  content: '';
+  position: absolute;
+  inset: -38% -42%;
+  z-index: -1;
+  background:
+    radial-gradient(closest-side, var(--glow-1), transparent 72%),
+    radial-gradient(closest-side at 26% 80%, var(--glow-2), transparent 68%);
+  pointer-events: none;
+}
+
+/* Tones the photo's pale wall toward the page colour so it sits in the dark theme. */
+.portraitWrap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 28px;
+  background: radial-gradient(120% 100% at 50% 38%, transparent 52%, var(--portrait-fade));
+  pointer-events: none;
+}
+
+.portrait {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 1px solid var(--line-strong);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+
+@media (min-width: 56rem) {
+  .grid {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.8fr);
+    gap: 4rem;
+  }
+
+  .portraitWrap {
+    justify-self: end;
+    width: min(100%, 22rem);
+  }
+}
+
+/* One orchestrated page-load sequence; nothing else on the page moves on its own. */
+@media (prefers-reduced-motion: no-preference) {
+  .rise {
+    animation: rise 0.85s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: calc(var(--i, 0) * 90ms);
+  }
+
+  .portraitWrap {
+    animation: fade-in 1.4s ease-out 0.2s both;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}

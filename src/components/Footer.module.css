@@ -1,0 +1,23 @@
+.footer {
+  padding-block: 2rem 2.5rem;
+  border-top: 1px solid var(--line);
+  color: var(--text-faint);
+  font-size: 0.875rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+}
+
+.row a {
+  color: var(--text-muted);
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 3px;
+}
+
+.row a:hover {
+  color: var(--accent);
+}

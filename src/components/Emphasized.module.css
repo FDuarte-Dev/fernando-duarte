@@ -1,0 +1,6 @@
+.metric {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.94em;
+  font-weight: 500;
+}
